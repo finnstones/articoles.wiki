@@ -1,4 +1,4 @@
-As security threats continue to increase, it's important to have a firm security plan in place. That means not only do you have to protect your assets, but you need to protect your people too. Hiring a security company can help you do just that, and there are many reasons why you should consider doing so. In this article, we'll discuss seven of the most important reasons why you should hire a security company. Ready to make the switch? Let's get started!
+As security threats continue to increase, it's important to have a firm security plan in place. That means not only do you have to protect your assets, but you need to protect your people too. Hiring a  can help you do just that, and there are many reasons why you should consider doing so. In this article, we'll discuss seven of the most important reasons why you should hire a security company. Ready to make the switch? Let's get started!
 
 ![](https://www.secureone.com/images/security-metal-detector.jpg)
 
